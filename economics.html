@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economics</title>
+
+<style>
+:root {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --header-bg: #000000;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --accent: #392626;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    padding: 0 20px;
+}
+
+/* HERO */
+.hero-card {
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    height: 260px;
+    margin-top: 30px;
+    background: linear-gradient(to right, rgba(179,93,93,0.8), rgba(0,0,0,0.5)),
+                url("images/140.jpg") center/cover;
+}
+
+.hero-content {
+    padding: 40px 50px;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.8rem;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description-section {
+    padding: 30px 0;
+}
+
+.course-title-main {
+    font-size: 1.6rem;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.description-section p {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+/* LECTURES */
+.lectures-header {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 40px 0 20px 0;
+}
+
+.lecture-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lecture-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.lecture-thumbnail {
+    width: 260px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.lecture-info {
+    flex: 1;
+}
+
+.lecture-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.lecture-info p {
+    line-height: 1.7;
+    color: var(--text-main);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .lecture-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .lecture-thumbnail {
+        width: 100%;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a href="index2.html" class="back-btn">⬅</a>
+
+<div class="container">
+
+<header class="hero-card">
+    <div class="hero-content">
+        <h1 class="hero-title">Economic Basics</h1>
+        <div class="hero-subtitle">Supply & Demand, Markets, and Personal Finance</div>
+    </div>
+</header>
+
+<section class="description-section">
+    <div class="course-title-main">
+       Economics studies how people, businesses, and governments use limited resources to satisfy needs and wants.
+    </div>
+    <p>
+       It also explains how money, prices, and markets work in everyday life.
+    </p>
+</section>
+
+<div class="lectures-header">Lectures</div>
+
+<div class="lecture-card">
+    <img src="image/90.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>1. Supply and Demand</h3>
+        <p>Explains how prices are determined. High demand with low supply increases prices; high supply with low demand lowers prices.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/91.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>2. Goods and Services</h3>
+        <p>Goods are tangible items, services are activities provided by others. Understanding them helps explain how the economy functions.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/92.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>3. Money and Banking</h3>
+        <p>Money facilitates trade; banks manage savings, loans, and transactions, keeping the economy organized and stable.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/93.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>4. Production and Consumption</h3>
+        <p>Production creates goods/services using resources; consumption uses these goods to satisfy needs. Balance affects economic growth.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/94.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>5. Market Types</h3>
+        <p>Markets are places where buyers and sellers exchange goods/services. Types include perfect competition, monopoly, and oligopoly.</p>
+    </div>
+</div>
+
+</div>
+</body>
+</html>

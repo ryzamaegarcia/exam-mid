@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anatomy</title>
+
+<style>
+:root {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --header-bg: #000000;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --accent: #392626;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    padding: 0 20px;
+}
+
+/* HERO */
+.hero-card {
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    height: 260px;
+    margin-top: 30px;
+    background: linear-gradient(to right, rgba(179,93,93,0.8), rgba(0,0,0,0.5)),
+                url("images/99.jpg") center/cover;
+}
+
+.hero-content {
+    padding: 40px 50px;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-subtitle {
+    font-size: 1.8rem;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description-section {
+    padding: 30px 0;
+}
+
+.course-title-main {
+    font-size: 1.6rem;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.description-section p {
+    font-size: 1.1rem;
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+/* LECTURES */
+.lectures-header {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 40px 0 20px 0;
+}
+
+.lecture-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lecture-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.lecture-thumbnail {
+    width: 260px;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.lecture-info {
+    flex: 1;
+}
+
+.lecture-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.lecture-info p {
+    line-height: 1.7;
+    color: var(--text-main);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .lecture-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .lecture-thumbnail {
+        width: 100%;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a href="index2.html" class="back-btn">⬅</a>
+
+<div class="container">
+
+<header class="hero-card">
+    <div class="hero-content">
+        <h1 class="hero-title">Human Anatomy</h1>
+        <div class="hero-subtitle">Body Systems and Functions.</div>
+    </div>
+</header>
+
+<section class="description-section">
+    <div class="course-title-main">
+        Human Anatomy is the study of the structure of the human body and how its parts are organized.<br><br>
+    </div>
+    <p>
+      We learn how the body functions and how to take care of it properly.
+    </p>
+</section>
+
+<div class="lectures-header">Lectures</div>
+
+<div class="lecture-card">
+    <img src="image/55.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>1. Skeletal System (bones and joints)</h3>
+        <p>Skeletal System (Bones and Joints) is the part of human anatomy that provides the body with structure, support, and protection. It is made up of 206 bones in the adult human body, including the skull, spine, ribs, arms, and legs. Bones work together to support the body’s shape and protect important organs like the brain, heart, and lungs. Joints are the places where two or more bones meet, allowing movement and flexibility. There are different types of joints such as hinge joints (like knees and elbows) and ball-and-socket joints (like shoulders and hips). The skeletal system also works with muscles to help the body move and perform daily activities. Overall, it is essential for support, movement, and protection of vital organs.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/56.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>2. Muscular System (muscles and movement)</h3>
+        <p>Muscular System (Muscles and Movement) is the part of human anatomy that allows the body to move and perform physical activities. It is made up of more than 600 muscles that work together with the bones and joints. Muscles help us walk, run, write, smile, and even breathe. There are three main types of muscles: skeletal muscles (for movement of the body), smooth muscles (found in internal organs like the stomach), and cardiac muscle (found in the heart). Skeletal muscles are controlled by our will, while smooth and cardiac muscles work automatically.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/57.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>3. Circulatory System (heart and blood flow)</h3>
+        <p>Circulatory System (Heart and Blood Flow) is a major system in human anatomy responsible for transporting blood, oxygen, nutrients, and waste products throughout the body. Its main organ is the heart, which acts as a pump that keeps blood moving continuously. The system also includes blood vessels such as arteries, veins, and capillaries that carry blood to and from different parts of the body. Arteries carry oxygen-rich blood away from the heart, while veins bring oxygen-poor blood back to the heart. The circulatory system helps deliver oxygen and nutrients to cells so the body can function properly.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/58.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>4. Respiratory System (lungs and breathing)</h3>
+        <p>Respiratory System (Lungs and Breathing) is the system in the human body responsible for taking in oxygen and removing carbon dioxide. It mainly involves the lungs, nose, trachea (windpipe), and diaphragm. When we inhale, air enters through the nose or mouth and travels down to the lungs. In the lungs, oxygen from the air is exchanged with carbon dioxide in the blood through tiny air sacs called alveoli. When we exhale, carbon dioxide is released out of the body. The diaphragm helps control breathing by moving up and down to allow air in and out of the lungs.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/59.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>5. Nervous System (brain, spinal cord, and nerves)</h3>
+        <p>Nervous System (Brain, Spinal Cord, and Nerves) is the control and communication system of the human body. It is made up of the brain, spinal cord, and a network of nerves that spread throughout the body. The brain acts as the main control center, responsible for thinking, memory, emotions, and decision-making. The spinal cord carries messages between the brain and the rest of the body. The nerves send signals to and from different parts of the body, allowing us to feel sensations like pain, touch, and temperature. The nervous system helps control both voluntary actions (like walking and speaking) and involuntary actions (like breathing and heartbeat).
+        </p>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>

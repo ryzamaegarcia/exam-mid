@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artificial Intelligence</title>
+
+<style>
+:root {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --header-bg: #000000;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --accent: #392626;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* ✅ BACK BUTTON (FIXED TOP LEFT) */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    color: black;
+    text-decoration: none;
+
+    border-radius: 50%;
+    font-size: 18px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    z-index: 9999;
+
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.1);
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* HERO */
+.hero-card {
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+
+    height: 260px;
+    margin-top: 30px;
+
+    background: linear-gradient(to right, rgba(179,93,93,0.8), rgba(0,0,0,0.5)),
+    url("images/192.jpg") center/cover;
+}
+
+.hero-content {
+    padding: 40px;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.hero-subtitle {
+    color: var(--accent);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* DESCRIPTION */
+.description-section {
+    padding: 30px 10px;
+}
+
+.course-title-main {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* LECTURES */
+.lectures-header {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 30px 10px;
+}
+
+.lecture-card {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+    background-color: var(--card-bg);
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.lecture-thumbnail {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.lecture-info h3 {
+    margin: 0 0 10px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .lecture-card {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ BACK BUTTON -->
+<a href="index2.html" class="back-btn">⬅</a>
+
+<div class="container">
+
+<header class="hero-card">
+    <div class="hero-content">
+        <h1 class="hero-title">Artificial Intelligence</h1>
+        <div class="hero-subtitle">Fundamental concepts of machine learning and Neural networks,</div>
+    </div>
+</header>
+
+<section class="description-section">
+    <div class="course-title-main">
+       Artificial Intelligence is rapidly transforming how we live, work, and interact with the digital world around us.<br><br>
+    </div>
+    <p>
+      As AI becomes integrated into every industry, having a basic grasp of these systems is a significant professional advantage.
+    </p>
+</section>
+
+<div class="lectures-header">Lectures</div>
+
+<div class="lecture-card">
+    <img src="image/125.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>1. Understanding Machine Learning </h3>
+        <p>Machine learning is the core subset of artificial intelligence that allows computers to learn from data without being explicitly programmed for every task. In this module, students explore how algorithms identify patterns in massive datasets to make accurate future predictions. By feeding a system examples rather than rules, the machine begins to improve its own performance over time through trial and error. This technology powers everything from the recommendation engines on Netflix to the spam filters in your email inbox. Learners will study the difference between supervised and unsupervised learning to understand how different models are built. Understanding these basics is essential for anyone looking to work in data science or high-tech product development.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/126.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>2.Neural Networks and Deep Learning</h3>
+        <p>Explore Neural networks are computational models inspired by the biological structure of the human brain's interconnected neurons. This advanced topic covers how "layers" of data processing allow machines to recognize complex images and translate human languages instantly. Deep learning is the specific technique that has led to recent breakthroughs in self-driving cars and facial recognition software. Students will learn how weights and biases within a network are adjusted to minimize errors during the training process. While the math behind these systems can be complex, this course focuses on the conceptual logic of how information flows through the nodes. Mastery of these concepts provides a window into the future of autonomous technology and robotics.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/127.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>3. Natural Language Processing (NLP)</h3>
+        <p>Natural Language Processing is the branch of AI that gives computers the ability to understand, interpret, and generate human language. This technology is what allows virtual assistants like Siri and Alexa to follow voice commands and respond with helpful information. In this section, students learn about tokenization, sentiment analysis, and how machines handle the nuances of human grammar. Large Language Models, such as the one you are interacting with now, are the most famous examples of modern NLP in action. Understanding how machines process text helps developers create more intuitive and accessible user interfaces for everyone. As global communication becomes more digital, NLP will continue to play a vital role in breaking down language barriers.
+        </p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/128.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>4.AI Ethics and Society</h3>
+        <p>As artificial intelligence gains more control over critical infrastructure and social systems, the study of AI ethics becomes a mandatory requirement for all developers. This topic examines the potential for "algorithmic bias," where unfair prejudices are accidentally programmed into automated decision-making tools. Students will discuss the impact of automation on the global job market and the displacement of traditional labor roles. The course also covers the importance of transparency, ensuring that AI systems can explain why they reached a specific conclusion. Protecting user privacy while training powerful models is a delicate balance that requires strict legal and moral frameworks. By focusing on ethics, we ensure that the benefits of AI are distributed fairly across all levels of society.</p>
+    </div>
+</div>
+
+<div class="lecture-card">
+    <img src="image/129.jpg" class="lecture-thumbnail">
+    <div class="lecture-info">
+        <h3>5. Computer Vision and Image Recognition</h3>
+        <p>Computer Vision is the field of AI that enables computers to "see" and interpret visual information from the world around them. Through this course, students discover how digital images are broken down into pixels and analyzed for specific shapes, colors, and textures. This technology is crucial for medical imaging, where AI can help doctors identify diseases in X-rays with higher accuracy than ever before. It also powers the augmented reality filters on social media and the safety sensors found in modern industrial robots. Learners will experiment with basic object detection algorithms to understand how a machine distinguishes a person from a lamppost. As cameras become smarter, the applications for computer vision in security, healthcare, and retail are expanding exponentially.</p>
+    </div>
+</div>
+
+</div>
+
+</body>
+</html>
